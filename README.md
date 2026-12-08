@@ -142,6 +142,7 @@ The final model achieved the following results:
 ## 🌐 Streamlit Web Application
 
 The project includes an interactive website called **HeartCare AI** with four sections:
+### LINK :https://heartdiseaseprediction-gxygrtvtjg9ysecxwjsrfe.streamlit.app/
 
 ### 1. Home
 - Project introduction.
